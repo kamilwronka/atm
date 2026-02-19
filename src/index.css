@@ -1,0 +1,30 @@
+@import url("https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&display=swap");
+@import "tailwindcss";
+
+:root {
+  font-family: "Space Grotesk", "Trebuchet MS", "Verdana", sans-serif;
+  color: #101010;
+  background-color: #ffe6a7;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-image:
+    radial-gradient(circle at 18% 22%, #ffea73 0 16%, transparent 16.5%),
+    radial-gradient(circle at 85% 32%, #84deff 0 13%, transparent 13.5%),
+    linear-gradient(132deg, #fff3cd 0%, #ffd69e 42%, #f5ffca 100%);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Archivo Black", "Franklin Gothic Medium", "Trebuchet MS", sans-serif;
+}
